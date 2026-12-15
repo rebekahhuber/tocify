@@ -17,14 +17,11 @@ Anything between these arrow marks is a note to you. It is ignored and never sho
 Write 3 to 5 sentences: what you study, in whom, with what methods, and what kinds of
 papers you most want to see. Plain language is fine. For example:
 
-  I study how sleep and daily stress relate to mood in adolescents with depression,
-  using smartphone surveys several times a day and wearable sleep tracking. I am most
-  interested in longitudinal and intervention studies, and in statistical methods for
-  intensive repeated measures. I care less about adult samples and imaging-only work.
+My research is focused on characterizing risk for suicide and mood disorders across development, and on identifying modifiable biopsychosocial factors and dynamic risk states that can be targeted in real time. My research utilizes digital mobile technologies and neuroimaging to identify cognitive and neurobiological risk factors for suicide in youth with mood disorders. Specifically, I investigate proximal and modifiable factors such as sleep and cognitive control that can be targeted through interventions to reduce suicide risk and improve long-term outcomes. 
 
 Delete the line below and write yours in its place.
 -->
-Replace this paragraph with 3 to 5 sentences describing your research.
+My research is focused on characterizing risk for suicide and mood disorders across development, and on identifying modifiable biopsychosocial factors and dynamic risk states that can be targeted in real time. My research utilizes digital mobile technologies and neuroimaging to identify cognitive and neurobiological risk factors for suicide in youth with mood disorders. Specifically, I investigate proximal and modifiable factors such as sleep and cognitive control that can be targeted through interventions to reduce suicide risk and improve long-term outcomes. 
 
 ## Journals
 
@@ -32,4 +29,6 @@ Replace this paragraph with 3 to 5 sentences describing your research.
 Your highest-priority journals, one per line. Full names are fine. Spelling matters:
 each one is looked up in PubMed. Delete the example line below.
 -->
-- Replace with a journal name
+- JAMA Psychiatry
+- Journal of the American Academy of Child and Adolescent Psychiatry
+- Journal of Affective Disorders
