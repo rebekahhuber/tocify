@@ -1,0 +1,20 @@
+name: Setup check
+
+# Press "Run workflow" to get a green/red checklist of everything your digest needs,
+# with exactly where to click for anything that is red. Safe to run any time.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+jobs:
+  check:
+    uses: SamSievertsen/tocify-engine/.github/workflows/setup-check.yml@v1
+    # Passed by name: "secrets: inherit" only works inside one account or organization,
+    # and the engine lives in SamSievertsen's account.
+    secrets:
+      OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+      NCBI_API_KEY: ${{ secrets.NCBI_API_KEY }}
