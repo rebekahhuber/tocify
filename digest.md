@@ -1,379 +1,295 @@
 # Youth Suicide Risk Digest
 
-*Week of 2026-12-21*
+*Week of 2026-12-29*
 
 A weekly digest of research on suicide and mood disorder risk in youth, emphasizing modifiable sleep and cognitive control factors, digital mobile phenotyping, and neuroimaging markers for real-time intervention. Scores are an AI model's judgement from the title and abstract only, so read them as triage and not as appraisal.
 
 | Section | Kept | Threshold |
 |---|---:|---:|
-| Youth Suicide Risk Factors | 15 | ≥ 0.60 |
-| Sleep and Cognitive Control | 4 | ≥ 0.60 |
-| Digital Phenotyping and Neuroimaging | 15 | ≥ 0.60 |
+| Youth Suicide Risk Factors | 14 | ≥ 0.60 |
+| Sleep and Cognitive Control | 2 | ≥ 0.60 |
+| Digital Phenotyping and Neuroimaging | 12 | ≥ 0.60 |
 | Adjacent Youth Mood Interventions | 5 | ≥ 0.65 |
 
-*39 kept from 280 scored, out of 301 papers gathered in the last 7 days. 14 sources; 16 of 39 include an abstract.*
+*33 kept from 237 scored, out of 253 papers gathered in the last 7 days. 7 sources; 9 of 33 include an abstract.*
 
 ---
 
 ## Youth Suicide Risk Factors
 
-### [Risk and protective factors for the incidence of reported suicidal ideation and attempts in adolescents: A longitudinal study using a nondisclosure option.](https://pubmed.ncbi.nlm.nih.gov/43205607/)
+### [Distinct risk architectures underlying suicidal transitions in adolescence: a longitudinal cohort study](https://www.sciencedirect.com/science/article/pii/S0165032726017878?dgcid=rss_sd_all)
 
-*J Affect Disord (PubMed)* · **0.90** · 2026-12-17
+*Journal of Affective Disorders / PubMed* · **0.98** · 2026-12-27
 
-`longitudinal` `risk factors` `suicidal ideation` `adolescents` `protective factors`
+`suicidal transitions` `adolescents` `longitudinal cohort` `risk stratification`
 
-Longitudinal investigation identifies sociodemographic, contextual, personality and interpersonal factors predicting suicidal ideation and attempts in adolescents, using a nondisclosure option.
+Longitudinal cohort of 10,499 adolescents without baseline suicide attempts followed for six months to identify outcome-specific risk architectures for suicidal transitions.
 
 <details><summary>Abstract snippet</summary>
 
-BACKGROUND: Developing models that predict the onset of suicidal thoughts and behaviors during adolescence is a research priority, while including a nondisclosure option in suicide assessments may provide valuable information while improving their ethical acceptability. The aim of this study was to examine sociodemographic, socioeconomic, contextual, personality, socio-emotional, and interpersonal factors associated with baseline suicidal ideation and attempts in adolescence, as well as with…
+Adolescence is a critical developmental period for the emergence and progression of suicidal thoughts and behaviors, yet clinically useful approaches for early identification and outcome-specific risk stratification of suicidal transitions remain limited. This longitudinal cohort study followed 10,499 adolescents (mean [SD] age at baseline, 15.89 [0.59] years; 5072 [48.3%] female) who reported no suicide attempts in the past 12 months at baseline for six months to identify outcome-specific…
 
 </details>
 
 ### [Parental Supportive Actions, Perceived Family Support, and Suicide Attempts in Transgender and Nonbinary Young People](https://www.sciencedirect.com/science/article/pii/S1054139X26003472?dgcid=rss_sd_all)
 
-*Journal of Adolescent Health* · **0.90**
+*Journal of Adolescent Health* · **0.95**
 
-`suicide attempts` `transgender` `family support` `protective factor`
+`suicide` `family support` `transgender` `youth`
 
-The title directly links parental supportive actions and perceived family support to suicide attempts among transgender and nonbinary young people, highlighting a proximal protective factor.
-
-### [Mind the gap: Parent-adolescent discrepancies in perceived family support and their associations with hopelessness and NSSI method versatility in depressed adolescents](https://www.sciencedirect.com/science/article/pii/S0165032726016666?dgcid=rss_sd_all)
-
-*Journal of Affective Disorders* · **0.88**
-
-`adolescents` `depression` `NSSI` `family support` `hopelessness`
-
-Depressed adolescents assessed for parent-adolescent discrepancies in family support linked to hopelessness and NSSI method versatility, a proximal self-harm risk indicator in youth mood disorder.
-
-### [Associations of traditional bullying and cyberbullying victimization with suicidal ideation, self-harm, and suicide attempts in depressed adolescents: A gender-stratified analysis.](https://pubmed.ncbi.nlm.nih.gov/43218022/)
-
-*J Affect Disord (PubMed)* · **0.85** · 2026-12-20
-
-`bullying` `suicidal ideation` `depression` `adolescent` `risk factor`
-
-Cross‑sectional analysis shows bullying victimization associated with increased suicidal ideation and attempts among depressed Chinese adolescents.
-
-<details><summary>Abstract snippet</summary>
-
-BACKGROUND: Due to impaired social functioning and reduced self-protection skills, depressed adolescents might be at higher risk of bullying victimization. Nevertheless, studies on bullying in depressed adolescents remain limited in China. METHODS: From January 2021 to January 2024, this cross-sectional study enrolled 525 depressed adolescents from eight hospitals in Anhui Province, China. After adjusting for covariates, hierarchical regression was applied to explore the relationship between…
-
-</details>
-
-### [Suicidal Ideation Profiles Among Inpatient Adolescents: A Latent Profile Analysis.](https://pubmed.ncbi.nlm.nih.gov/43215130/)
-
-*Int J Methods Psychiatr Res (PubMed)* · **0.85** · 2026-12-01
-
-`latent profile` `EMA` `inpatient adolescents` `suicidal ideation` `risk profiling`
-
-Latent profile analysis of EMA data from inpatient adolescents reveals distinct profiles of suicidal ideation intensity, frequency and variability.
-
-<details><summary>Abstract snippet</summary>
-
-OBJECTIVE: Previous studies in adults identified distinct latent profiles differing in intensity, frequency and short-term variability of suicidal ideation. We examined whether comparable profiles could be identified in inpatient adolescents. METHODS: Inpatient adolescents (N = 51; 12-18 years) completed ecological momentary assessments (7 assessments/day for 7 days), including ratings of momentary active suicidal ideation. We used suicidal ideation intensity (i.e., mean, maximum), frequency…
-
-</details>
+The title references suicide attempts and family support in transgender and nonbinary young people, directly addressing proximal suicide risk factors in youth.
 
 ### [Age-Based and Person-Centered Stratification of Risk for Suicide in Child Psychiatric Outpatients](https://www.sciencedirect.com/science/article/pii/S0890856726022835?dgcid=rss_sd_all)
 
-*Journal of the American Academy of Child and Adolescent Psychiatry* · **0.85**
+*Journal of the American Academy of Child and Adolescent Psychiatry* · **0.90**
 
-`suicide risk` `age stratification` `child psychiatric outpatients`
+`suicide risk` `youth` `stratification` `outpatients`
 
-Age-based and person-centered stratification of risk for suicide is studied in child psychiatric outpatients.
+Age-based and person-centered stratification of suicide risk in child psychiatric outpatients directly addresses youth suicide risk characterization.
 
 ### [Pathways to Protection: Factors Associated With Decreased Mental Health and Suicide Risk in U.S. High School Students by Gender and Sexual Identity](https://www.sciencedirect.com/science/article/pii/S1054139X26003915?dgcid=rss_sd_all)
 
-*Journal of Adolescent Health* · **0.85**
+*Journal of Adolescent Health* · **0.88**
 
-`suicide risk` `high school students` `gender` `sexual identity`
+`suicide risk` `protective factors` `adolescents` `gender/sexual identity`
 
-Factors associated with decreased mental health and suicide risk in U.S. high school students by gender and sexual identity are discussed.
+Examines factors associated with decreased mental health and suicide risk among U.S. high school students by gender and sexual identity, directly addressing youth suicide risk and protective factors.
 
-### [Risk Factors for Hospital Admission in Children Presenting to the Emergency Department With Self-Harm](https://www.sciencedirect.com/science/article/pii/S1054139X26004623?dgcid=rss_sd_all)
+### [Risk prediction models of non-suicidal self-injury among adolescents: a systematic review and meta-analysis.](https://pubmed.ncbi.nlm.nih.gov/43235321/)
 
-*Journal of Adolescent Health* · **0.82**
+*BMC Psychiatry (PubMed)* · **0.75** · 2026-10-03
 
-`self-harm` `children` `emergency department` `risk factors` `hospital admission`
+`NSSI` `risk prediction` `adolescents` `meta-analysis`
 
-Risk factors for hospital admission among children presenting to the emergency department with self-harm, a direct youth self-harm risk study.
-
-### [Time, place, and circumstance of suicide deaths and their association with suicide methods: A nationwide study based on the Korean national investigations of suicide victims (2013–2020)](https://www.sciencedirect.com/science/article/pii/S0165032726017222?dgcid=rss_sd_all)
-
-*Journal of Affective Disorders* · **0.80**
-
-`suicide deaths` `methods` `nationwide` `Korea`
-
-The title presents a nationwide study of suicide deaths and method associations, directly addressing suicide outcomes and risk patterns.
-
-### [Predicting suicidality from crisis symptoms: A two-part multilevel analysis of ecological momentary assessment data](https://www.sciencedirect.com/science/article/pii/S016503272601654X?dgcid=rss_sd_all)
-
-*Journal of Affective Disorders* · **0.78**
-
-`ecological momentary assessment` `suicidality` `crisis symptoms` `multilevel` `proximal risk`
-
-Suicidality predicted from crisis symptoms using two-part multilevel analysis of ecological momentary assessment data, targeting near-term risk states.
-
-### [Guilt, depressed mood and suicidal ideation in major depression: between- and within-person evidence from three multicenter cohorts](https://www.sciencedirect.com/science/article/pii/S0165032726016824?dgcid=rss_sd_all)
-
-*Journal of Affective Disorders* · **0.75**
-
-`suicidal ideation` `major depression` `multicenter` `within-person` `dynamic risk`
-
-Suicidal ideation in major depression examined with between- and within-person models across three multicenter cohorts, capturing dynamic within-person risk states in a mood disorder sample.
-
-### [Psychological flexibility predicts 6-month psychological distress in Chinese adolescents: Overall and dimension-specific associations with symptom severity, onset, and remission](https://www.sciencedirect.com/science/article/pii/S0165032726017349?dgcid=rss_sd_all)
-
-*Journal of Affective Disorders / PubMed* · **0.75** · 2026-12-15
-
-`psychological flexibility` `adolescents` `distress` `modifiable`
-
-The title states that psychological flexibility predicts 6‑month psychological distress in Chinese adolescents, indicating a modifiable proximal factor for suicide risk.
+Systematic review and meta-analysis of predictive performance, common predictors, and methodological quality of adolescent NSSI risk prediction models.
 
 <details><summary>Abstract snippet</summary>
 
-BACKGROUND: Psychological flexibility may be a modifiable factor for adolescent psychological distress, but it remains unclear whether overall psychological flexibility and its six dimensions predict the severity, onset, and remission of psychological distress over 6 months. METHODS: Participants were 13,106 adolescents aged 12-18 years (49.2% female) from the Linqing Adolescent Health and Well-being Cohort in China, with 12,653 completing the 6-month follow-up. Psychological flexibility and…
+BACKGROUND: Non-suicidal self-injury (NSSI) among adolescents has serious adverse effects on individuals, families, and society. There has been a significant increase in research on risk prediction models for adolescent NSSI; however, the quality of these models and their clinical applicability remain unclear. We conducted a systematic review and meta-analysis of predictive performance, common predictors and methodological quality of existing NSSI risk prediction models among adolescents.…
 
 </details>
 
-### [Modeling the temporal dynamics of suicidal ideation](https://www.sciencedirect.com/science/article/pii/S0165032726016551?dgcid=rss_sd_all)
+### [Risk Factors for Hospital Admission in Children Presenting to the Emergency Department With Self-Harm](https://www.sciencedirect.com/science/article/pii/S1054139X26004623?dgcid=rss_sd_all)
 
-*Journal of Affective Disorders* · **0.72**
+*Journal of Adolescent Health* · **0.75**
 
-`suicidal ideation` `temporal dynamics` `modeling` `proximal risk`
+`self-harm` `emergency department` `hospital admission` `children`
 
-Temporal dynamics of suicidal ideation modeled directly, addressing dynamic proximal risk states central to suicide risk characterization.
+Study of risk factors for hospital admission among children presenting to the emergency department with self-harm.
 
-### [Directionality of the relationship between problematic social media use and internalizing problems in adolescents: Methodological considerations regarding the study by Berges et al.](https://www.sciencedirect.com/science/article/pii/S0165032726017131?dgcid=rss_sd_all)
+### [Contrasting patterns of neurocognition and affective processing in youth across the bipolar spectrum](https://www.sciencedirect.com/science/article/pii/S016503272601760X?dgcid=rss_sd_all)
 
-*Journal of Affective Disorders* · **0.70**
+*Journal of Affective Disorders* · **0.75**
 
-`social media` `adolescents` `internalizing problems` `directionality`
+`bipolar` `youth` `neurocognition` `affective processing`
 
-The title investigates the directionality between problematic social media use and internalizing problems in adolescents, a proximal digital risk factor for suicide.
+The title contrasts neurocognition and affective processing in youth with bipolar spectrum, directly addressing cognitive control and emotion regulation as proximal risk factors.
+
+### [Genetic liability for internalizing–externalizing traits in Mexican youth](https://www.sciencedirect.com/science/article/pii/S0165032726017027?dgcid=rss_sd_all)
+
+*Journal of Affective Disorders* · **0.75**
+
+`genetic liability` `internalizing` `externalizing` `Mexican youth`
+
+The title examines genetic liability for internalizing–externalizing traits in Mexican youth, a proximal risk factor for mood disorders and potential suicide risk.
+
+### [Mental health outcomes of problematic social media use in an adolescent clinical population: Risk and protective factors](https://www.sciencedirect.com/science/article/pii/S0165032726017659?dgcid=rss_sd_all)
+
+*Journal of Affective Disorders / PubMed / PubMed* · **0.70** · 2026-12-25
+
+`social media` `clinical youth` `risk factors` `longitudinal`
+
+Six-month longitudinal study of 1,113 youth aged 8-20 with depression and/or suicidal ideation or behavior, examining social media use categories and predictors of problematic use.
+
+<details><summary>Abstract snippet</summary>
+
+Mental health issues co-occur in youth with both high duration and problematic social media use (PSMU), yet studies in clinical populations and longitudinal designs are limited. Here, social media use among youth with depression, suicidal ideation and/or behaviors was examined in a clinical sample of 1113 youth, aged 8-20. Changes in social media usage categories, media use outcomes, and predictors of high duration and problematic use were assessed between initial evaluation and six-month…
+
+</details>
 
 ### [Youth and Young Adult Suicide by County, Race, and/or Ethnicity in the United States, 2000–2019](https://www.sciencedirect.com/science/article/pii/S1054139X26003885?dgcid=rss_sd_all)
 
-*Journal of Adolescent Health* · **0.68**
+*Journal of Adolescent Health* · **0.70**
 
-`youth suicide` `epidemiology` `race` `ethnicity` `United States`
+`suicide` `youth` `disparities` `epidemiology`
 
-Youth and young adult suicide described by county, race, and ethnicity across 2000–2019, providing epidemiological risk context without proximal or modifiable mechanisms.
+County-level analysis of youth and young adult suicide rates by race and ethnicity in the United States from 2000 to 2019.
+
+### [Insulin Resistance and Leptin Dysregulation Impact In Vivo Brain Structure and Cognitive Functioning in Mood Disorders: A Multimodal Partial Least Squares Path Modeling Study](https://www.sciencedirect.com/science/article/pii/S2451902226000479?dgcid=rss_sd_all)
+
+*Biological Psychiatry: Cognitive Neuroscience and Neuroimaging* · **0.70**
+
+`insulin resistance` `leptin` `mood disorders` `cognitive functioning`
+
+The title links insulin resistance and leptin dysregulation to brain structure and cognitive functioning in mood disorders, providing biological markers relevant to proximal risk and cognitive control.
+
+### [Psychological flexibility predicts 6-month psychological distress in Chinese adolescents: Overall and dimension-specific associations with symptom severity, onset, and remission](https://www.sciencedirect.com/science/article/pii/S0165032726017349?dgcid=rss_sd_all)
+
+*Journal of Affective Disorders* · **0.70**
+
+`psychological flexibility` `adolescents` `distress` `symptom severity`
+
+The title finds that psychological flexibility predicts 6‑month distress in Chinese adolescents, indicating a protective factor relevant to youth mental health and suicide risk.
+
+### [Dynamic fluctuations in social cognitions predict suicidal ideation](https://www.sciencedirect.com/science/article/pii/S0165032726017520?dgcid=rss_sd_all)
+
+*Journal of Affective Disorders* · **0.65**
+
+`suicidal ideation` `social cognition` `dynamic risk`
+
+Dynamic fluctuations in social cognitions are examined as predictors of suicidal ideation.
+
+### [Exposure to suicide versus non-suicide sudden death and no exposure in military veterans: Prevalence and mental health correlates](https://www.sciencedirect.com/science/article/pii/S0165032726017556?dgcid=rss_sd_all)
+
+*Journal of Affective Disorders / PubMed* · **0.60** · 2026-12-21
+
+`adolescents` `mental health` `dual-factor model` `educational stages`
+
+The title examines mental health profiles and network structures across Chinese adolescent educational stages using a dual‑factor framework, providing relevant adolescent mental health data though not suicide‑specific.
+
+<details><summary>Abstract snippet</summary>
+
+OBJECTIVE: Research on suicide exposure in veterans is limited and inconsistent. Studies have not evaluated whether suicide exposure confers unique risk compared with exposure to other manners of sudden death in veterans. METHODS: 4950 randomly selected veterans within five years of military separation were surveyed about suicide and other sudden death exposures; 1271 subsequently completed a survey assessing mental health and socio-demographics. Self-report measures screened for posttraumatic…
+
+</details>
 
 ---
 
 ## Sleep and Cognitive Control
 
-### [The triad of risk: Sleep disturbance, problematic smartphone use, and eveningness in adolescent suicidality.](https://pubmed.ncbi.nlm.nih.gov/43205277/)
-
-*Psychiatry Res (PubMed)* · **0.80** · 2026-12-08
-
-`sleep` `smartphone use` `chronotype` `suicidality` `digital phenotyping`
-
-Study examines the intertwined effects of sleep disturbance, problematic smartphone use, and chronotype on adolescent suicidality, highlighting sleep as a modifiable target.
-
-<details><summary>Abstract snippet</summary>
-
-BACKGROUNDS: Suicide risk, a prevalent mental health concern, significantly impacts individuals' quality of life and physical well-being. This risk encompasses suicide ideation, planning, and attempts. Sleep disturbances, problematic mobile phone use (PMPU), and chronotype are recognized as important factors influencing mental health and potentially influencing suicide risk. However, the interconnected relationships among these factors and their combined effects on suicide risk remain…
-
-</details>
-
-### [Feasibility, Engagement, and Outcomes of a Mobile-Based Sleep Intervention for Adolescents: Nonrandomized Mixed Methods Study.](https://pubmed.ncbi.nlm.nih.gov/43192055/)
-
-*JMIR Form Res (PubMed)* · **0.75** · 2026-12-15
-
-`sleep` `digital health` `feasibility` `adolescent` `suicide risk`
-
-Mobile-based sleep intervention for adolescents targets insomnia, a known risk factor for suicidality, using digital delivery.
-
-<details><summary>Abstract snippet</summary>
-
-BACKGROUND: Most adolescent mental health issues remain undetected and untreated, with insomnia being a potent risk factor for psychopathology and suicidality. Digital single-session interventions (SSIs), which target sleep, offer scalable, accessible opportunities for preventive solutions that may overcome barriers such as stigma and low engagement, particularly among underserved groups. OBJECTIVE: This study evaluated the feasibility of a mobile-based sleep intervention delivered through…
-
-</details>
-
-### [Sleep-Related Correlates of Suicidal Ideation in Early Severe Mental Illness: A Transdiagnostic Actigraphic Pilot Study.](https://pubmed.ncbi.nlm.nih.gov/43188742/)
-
-*Early Interv Psychiatry (PubMed)* · **0.75** · 2026-12-01
-
-`sleep` `actigraphy` `suicidal ideation` `bipolar` `transdiagnostic`
-
-Actigraphic pilot study shows sleep disturbances correlate with suicidal ideation in early psychosis and bipolar disorder, using digital sleep monitoring.
-
-<details><summary>Abstract snippet</summary>
-
-BACKGROUND: Sleep disturbances have been increasingly recognized as potential transdiagnostic correlates of suicidal ideation. In the early stages of severe mental illness, disrupted sleep may amplify emotional dysregulation and cognitive disorganization, thereby potentially contributing to suicidal ideation. METHODS: Twenty participants aged 18-35 years with first-episode psychosis or bipolar disorder were recruited from community mental health services in Bologna, Italy. Suicidal ideation was…
-
-</details>
-
 ### [When Screens Intervene: The Mediating Role of Evening Screen Use in Adolescent Mental Health and Sleep via Temporal Analyses](https://www.sciencedirect.com/science/article/pii/S1054139X26004003?dgcid=rss_sd_all)
 
-*Journal of Adolescent Health* · **0.72**
+*Journal of Adolescent Health* · **0.65**
 
-`sleep` `adolescents` `screen use` `temporal analysis` `mental health`
+`evening screen use` `sleep` `adolescent mental health` `temporal analyses`
 
-Evening screen use examined as a mediator of adolescent mental health and sleep through temporal analyses, positioning sleep as a modifiable mechanism in youth.
+Temporal analyses examining evening screen use as a mediator between adolescent mental health and sleep.
+
+### [Heterogeneity in the alignment of objective and subjective assessments of hot inhibitory control in bipolar disorder](https://www.sciencedirect.com/science/article/pii/S016503272601774X?dgcid=rss_sd_all)
+
+*Journal of Affective Disorders / PubMed* · **0.60** · 2026-12-21
+
+`inhibitory control` `bipolar disorder` `emotion regulation` `self-report`
+
+Preliminary study comparing an emotional antisaccade task with self-report emotion-regulation measures of hot inhibitory control in bipolar disorder.
+
+<details><summary>Abstract snippet</summary>
+
+BACKGROUND: The relationship between objective and subjective measurements of emotional 'hot' cognition has not been well-established in bipolar disorder (BD). This preliminary study examined alignment between a performance-based measure of hot inhibitory control and self-report measures of emotion regulation that encompass inhibition-relevant dimensions. METHODS: Associations between an emotional antisaccade task, the Difficulties in Emotion Regulation Scale and the Cognitive Emotion…
+
+</details>
 
 ---
 
 ## Digital Phenotyping and Neuroimaging
 
-### [Comparing smartphone passive sensing accuracy with clinical and self-report measures of suicide risk in female adolescents: a pilot study.](https://pubmed.ncbi.nlm.nih.gov/43190757/)
+### [Brainwide Structural Markers of Familial and Clinical Risk for Bipolar Disorder in Youth](https://www.sciencedirect.com/science/article/pii/S2451902226001503?dgcid=rss_sd_all)
 
-*Eur Child Adolesc Psychiatry (PubMed)* · **0.90** · 2026-12-15
+*Biological Psychiatry: Cognitive Neuroscience and Neuroimaging* · **0.95**
 
-`passive sensing` `smartphone` `suicide risk` `female adolescents` `pilot`
+`bipolar` `neuroimaging` `youth` `risk`
 
-Pilot study uses deep learning on passive smartphone data to detect next‑week high‑risk suicidal thoughts and behaviors in female adolescents, compared to clinical assessment.
+The title reports brainwide structural markers of familial and clinical risk for bipolar disorder in youth, aligning with neurobiological risk markers sought in digital phenotyping and neuroimaging research.
+
+### [Anterior cingulate cortex subregional functional connectivity across depressive, manic, and euthymic groups in bipolar disorder: A cross-sectional study](https://www.sciencedirect.com/science/article/pii/S0165032726017714?dgcid=rss_sd_all)
+
+*Journal of Affective Disorders / PubMed* · **0.90** · 2026-12-24
+
+`ACC` `functional connectivity` `bipolar disorder` `fMRI`
+
+The title reports ACC subregional functional connectivity across depressive, manic, and euthymic groups in bipolar disorder, using fMRI to examine neurobiological states that relate to mood‑related risk.
 
 <details><summary>Abstract snippet</summary>
 
-Passive smartphone sensing enables continuous, low-burden monitoring of behavioral patterns potentially associated with suicidal thoughts and behaviors, but its predictive utility relative to clinical assessments and self-reports is not well established. This study evaluated the predictive utility of deep learning models based on passive smartphone data for detecting next-week high-risk suicidal thoughts and behaviors (STB) in female adolescents, compared with prior clinician-administered…
+BACKGROUND: Previous studies have implicated prefrontal-limbic dysfunction in bipolar disorder (BD), with the anterior cingulate cortex (ACC) as a key hub. However, ACC subregional functional connectivity (FC) across depressive (BD-D), manic (BD-M), and euthymic (BD-E) states remains unclear. METHODS: We included 93 patients with BD (BD-D = 32, BD-M = 26, BD-E = 35) and 34 healthy controls (HCs). Ten ACC subregions were selected as seeds to compare whole-brain FC across the four groups. Partial…
 
 </details>
 
-### [Timing-Specific Deviations in Trajectories of Frontoparietal Network Connectivity in Adolescence Precede the Onset of Depression and Anxiety](https://www.sciencedirect.com/science/article/pii/S2451902226003484?dgcid=rss_sd_all)
+### [Measuring What We Miss: Temporal Coverage Gaps in EMA-Based Assessment of Suicidal Thinking.](https://pubmed.ncbi.nlm.nih.gov/43228378/)
 
-*Biological Psychiatry: Cognitive Neuroscience and Neuroimaging* · **0.85**
+*Arch Suicide Res (PubMed)* · **0.80** · 2026-12-22
 
-`frontoparietal` `connectivity` `adolescence` `depression` `anxiety` `trajectories`
+`EMA` `suicidal thinking` `sampling` `measurement`
 
-Timing-specific deviations in frontoparietal network connectivity trajectories in adolescence precede the onset of depression and anxiety, directly linking developmental neuroimaging to mood disorder risk in youth.
+Examines how well person-level profiles of suicidal thinking can be recovered with fewer EMA surveys and whether since-last-survey probes offset information loss.
 
-### [Brainwide Structural Markers of Familial and Clinical Risk for Bipolar Disorder in Youth](https://www.sciencedirect.com/science/article/pii/S2451902226001503?dgcid=rss_sd_all)
+<details><summary>Abstract snippet</summary>
+
+OBJECTIVE: Ecological momentary assessment (EMA) has elucidated the dynamic nature of suicidal thinking, yet little work has explored optimal EMA protocols for suicidal thinking that balance sampling density, participant burden, and compliance considerations. The current study examines how well person-level profiles of suicidal thinking, determined by high-compliance days, can be recovered with fewer surveys. Further, of interest is whether since-last-survey probes offset the information loss…
+
+</details>
+
+### [Longitudinal contributions of mother-toddler neural synchrony and maternal depression to children’s neural reward response](https://www.sciencedirect.com/science/article/pii/S2451902226003459?dgcid=rss_sd_all)
 
 *Biological Psychiatry: Cognitive Neuroscience and Neuroimaging* · **0.80**
 
-`structural markers` `bipolar` `youth` `neuroimaging`
+`neural synchrony` `maternal depression` `longitudinal` `neuroimaging` `reward`
 
-The title reports brainwide structural markers of familial and clinical risk for bipolar disorder in youth, using neuroimaging to identify risk markers.
+The title presents a longitudinal study of mother‑toddler neural synchrony and maternal depression predicting children’s neural reward response, offering neurobiological risk markers relevant to early development.
 
-### [Social big data techniques to analyse the mental health of young people on social media: A Systematic Review.](https://pubmed.ncbi.nlm.nih.gov/43214193/)
+### [Static and dynamic alterations of brain regional homogeneity and their associations with lipid metabolism in adolescents with atypical depression](https://www.sciencedirect.com/science/article/pii/S0165032726017283?dgcid=rss_sd_all)
 
-*Digit Health (PubMed)* · **0.80** · 2026-12-02
+*Journal of Affective Disorders* · **0.80**
 
-`social big data` `social media` `youth mental health` `systematic review`
+`brain regional homogeneity` `atypical depression` `adolescents` `lipid metabolism` `neuroimaging`
 
-The title is a systematic review of social big data techniques to analyse mental health of young people on social media, directly aligning with digital phenotyping methods.
+The title investigates static and dynamic brain regional homogeneity alterations associated with lipid metabolism in adolescents with atypical depression, linking neuroimaging to mood disorder risk in youth.
 
-<details><summary>Abstract snippet</summary>
+### [Timing-Specific Deviations in Trajectories of Frontoparietal Network Connectivity in Adolescence Precede the Onset of Depression and Anxiety](https://www.sciencedirect.com/science/article/pii/S2451902226003484?dgcid=rss_sd_all)
 
-Background: Social media platforms generate rich data that can offer insights into youth mental health. Understanding how these data were associated with youth mental health is essential for uncovering the mechanisms of social media and youth mental health. Objective: The objective of this systematic review was to synthesise evidence on (1) associations between social big data variables and mental health outcomes among young people and (2) the use of social big data to detect or predict mental…
+*Biological Psychiatry: Cognitive Neuroscience and Neuroimaging* · **0.80**
 
-</details>
+`adolescence` `frontoparietal connectivity` `depression risk` `neuroimaging`
 
-### [Aberrant Emotion Processing Circuitry in Youth At Risk for Bipolar Disorder Receiving Treatment](https://www.sciencedirect.com/science/article/pii/S0890856726022884?dgcid=rss_sd_all)
+Frontoparietal network connectivity trajectories in adolescence are examined as preceding depression and anxiety onset, directly addressing developmental neuroimaging risk markers.
 
-*Journal of the American Academy of Child and Adolescent Psychiatry / PubMed* · **0.75** · 2026-12-14
+### [Systematic Review: Neural Underpinnings of Subthreshold Symptomatic Risk for Bipolar Disorder in Young People](https://www.sciencedirect.com/science/article/pii/S0890856726022811?dgcid=rss_sd_all)
 
-`youth` `bipolar risk` `amygdala` `vlPFC` `fMRI` `treatment`
+*Journal of the American Academy of Child and Adolescent Psychiatry* · **0.78**
 
-Prospective randomized trial examines aberrant amygdala‑ventrolateral prefrontal cortex circuitry in youth at risk for bipolar disorder during antidepressant treatment.
+`bipolar disorder` `neuroimaging` `youth` `subthreshold` `systematic review`
 
-<details><summary>Abstract snippet</summary>
+Systematic review of neural underpinnings of subthreshold bipolar risk in young people; neuroimaging of youth mood risk, though not suicide-specific.
 
-OBJECTIVE: Youth with a family history of bipolar disorder (BD) have aberrant amygdala-ventrolateral prefrontal cortex (vlPFC) circuitry and may be at increased risk of manic-like hyperarousal behaviors with antidepressant exposure. We conducted a prospective, randomized placebo-controlled trial investigating vlPFC and amygdala functional connectivity before and during escitalopram or placebo treatment to identify neurofunctional biomarkers of hyperarousal adverse events in these high-risk…
+### [Network localization of reward outcome abnormalities in major depressive disorder and addiction: A functional connectivity network mapping study](https://www.sciencedirect.com/science/article/pii/S0165032726017192?dgcid=rss_sd_all)
 
-</details>
+*Journal of Affective Disorders* · **0.75**
+
+`functional connectivity` `reward` `MDD` `addiction` `network mapping`
+
+The title maps functional connectivity of reward outcome abnormalities in major depressive disorder and addiction, providing neuroimaging evidence of neural circuitry relevant to mood disorder risk.
 
 ### [Cingulum Bundle White Matter in Bipolar Disorder: Relationship With Impulsivity and Suicide Attempt](https://www.sciencedirect.com/science/article/pii/S2451902226001485?dgcid=rss_sd_all)
 
 *Biological Psychiatry: Cognitive Neuroscience and Neuroimaging* · **0.70**
 
-`white matter` `bipolar` `impulsivity` `suicide attempt` `neuroimaging`
+`white matter` `bipolar disorder` `impulsivity` `suicide attempt`
 
-MRI study shows cingulum bundle white matter integrity associated with impulsivity and suicide attempt in bipolar disorder, focusing on neural circuitry.
+Cingulum bundle white matter study in bipolar disorder examining associations with impulsivity and suicide attempt.
 
-### [Individualized neural interplay between impulsivity (urgency) and depression (somatic complaints) unveils two profiles differentially associated with adolescent major depressive disorder](https://www.sciencedirect.com/science/article/pii/S0165032726016769?dgcid=rss_sd_all)
+### [Aberrant Emotion Processing Circuitry in Youth At Risk for Bipolar Disorder Receiving Treatment](https://www.sciencedirect.com/science/article/pii/S0890856726022884?dgcid=rss_sd_all)
+
+*Journal of the American Academy of Child and Adolescent Psychiatry* · **0.70**
+
+`bipolar risk` `youth` `emotion processing` `neuroimaging`
+
+Neuroimaging study of aberrant emotion processing circuitry in youth at risk for bipolar disorder receiving treatment.
+
+### [Speech acoustic features in non-suicidal self-injury and suicidal ideation screening status among participants with NSSI: An exploratory machine learning and longitudinal study](https://www.sciencedirect.com/science/article/pii/S0165032726017040?dgcid=rss_sd_all)
 
 *Journal of Affective Disorders* · **0.70**
 
-`impulsivity` `depression` `adolescent` `neural interplay` `fMRI`
+`speech acoustics` `NSSI` `suicidal ideation` `machine learning`
 
-Exploratory analysis reveals individualized neural interplay between impulsivity (urgency) and depression in adolescents with MDD, highlighting risk profiles via fMRI.
+Exploratory machine-learning and longitudinal study of speech acoustic features for NSSI and suicidal ideation screening status among participants with NSSI.
 
-### [Resting-state EEG microstates in treatment-resistant depression: Exploratory case-control patterns and sham-controlled longitudinal changes following iTBS](https://www.sciencedirect.com/science/article/pii/S016503272601699X?dgcid=rss_sd_all)
+### [Coordinate-Based fMRI Meta-Analyses of Episodic Memory Encoding and Retrieval in Depression](https://www.sciencedirect.com/science/article/pii/S2451902226003423?dgcid=rss_sd_all)
 
-*Journal of Affective Disorders* · **0.70**
+*Biological Psychiatry: Cognitive Neuroscience and Neuroimaging* · **0.70**
 
-`neuroimaging` `EEG` `depression` `treatment‑resistant`
+`fMRI` `memory` `depression` `meta-analysis`
 
-The title reports resting‑state EEG microstate analysis in treatment‑resistant depression with a sham‑controlled longitudinal design, indicating neuroimaging methods applied to a mood disorder.
-
-### [Altered Neural Oscillatory Coupling Reveals Cognitive Control Deficits with Hierarchical Characteristics and Emotional Specificity in Major Depressive Disorder](https://www.sciencedirect.com/science/article/pii/S2451902226003162?dgcid=rss_sd_all)
-
-*Biological Psychiatry: Cognitive Neuroscience and Neuroimaging* · **0.68**
-
-`cognitive control` `major depressive disorder` `neural oscillations` `neuroimaging` `emotional specificity`
-
-Neural oscillatory coupling linked to cognitive control deficits with emotional specificity in major depressive disorder, a cognitive control risk marker in mood disorder.
-
-### [Central autonomic network oscillations, heart rate variability, and symptom severity in major depressive disorder: an MEG study](https://www.nature.com/articles/s41398-026-04650-x)
-
-*Translational Psychiatry* · **0.65** · 2026-12-18
-
-`MEG` `autonomic network` `depression` `neuroimaging`
-
-The title describes an MEG study of central autonomic network oscillations and heart rate variability in major depressive disorder, a neuroimaging approach to symptom severity.
-
-<details><summary>Abstract snippet</summary>
-
-Translational Psychiatry, Published online: 18 December 2026; doi:10.1038/s41398-026-04650-x Central autonomic network oscillations, heart rate variability, and symptom severity in major depressive disorder: an MEG study
-
-</details>
-
-### [Systematic Review: Neural Underpinnings of Subthreshold Symptomatic Risk for Bipolar Disorder in Young People](https://www.sciencedirect.com/science/article/pii/S0890856726022811?dgcid=rss_sd_all)
-
-*Journal of the American Academy of Child and Adolescent Psychiatry* · **0.65**
-
-`systematic review` `neural underpinnings` `bipolar` `young people`
-
-A systematic review addresses neural underpinnings of subthreshold symptomatic risk for bipolar disorder in young people.
-
-### [Static and dynamic alterations of brain regional homogeneity and their associations with lipid metabolism in adolescents with atypical depression.](https://pubmed.ncbi.nlm.nih.gov/43186822/)
-
-*J Affect Disord (PubMed)* · **0.60** · 2026-12-14
-
-`brain homogeneity` `lipid metabolism` `atypical depression` `adolescent` `fMRI`
-
-Resting‑state fMRI study detects brain regional homogeneity alterations and their correlation with lipid metabolism in adolescents with atypical depression, a tangential link to suicide risk.
-
-<details><summary>Abstract snippet</summary>
-
-BACKGROUND: Adolescents diagnosed with atypical depression (AD) may exhibit distinct pathological mechanisms. This study aims to explore the neurobiological underpinnings of AD by detecting spontaneous neural activity and its associations with lipid metabolism in this population. METHOD: The study recruited 31 adolescents with AD, 62 adolescents with non-atypical depression (NAD), and 52 demographically matched healthy controls (HCs). All participants underwent resting-state functional magnetic…
-
-</details>
-
-### [Generative AI Use Across Profiles of Mental Disorders, Help-seeking and Treatment: Latent Class Analysis](https://www.medrxiv.org/content/10.64898/2026.12.17.26370781v1?rss=1)
-
-*medRxiv Psychiatry and Clinical Psychology* · **0.60** · 2026-12-21
-
-`generative AI` `digital phenotyping` `suicidality` `university students`
-
-The title outlines a study of generative AI use for mental health support across profiles including suicidality among university students, employing digital phenotyping methods.
-
-<details><summary>Abstract snippet</summary>
-
-Background: General-purpose generative AI (GenAI) chatbots have emerged as a source of mental health and emotional support, but how this use relates to psychiatric burden, treatment, and unmet care needs remains unclear. Objective: To examine GenAI use for support across distinct profiles of psychiatric burden (common and severe mental disorders, functional impairment, suicidality), perceived need, and treatment status among Canadian university students. Methods: We analyzed one year (May 2025…
-
-</details>
-
-### [Network localization of reward outcome abnormalities in major depressive disorder and addiction: A functional connectivity network mapping study](https://www.sciencedirect.com/science/article/pii/S0165032726017192?dgcid=rss_sd_all)
-
-*Journal of Affective Disorders* · **0.60**
-
-`functional connectivity` `reward` `MDD` `addiction` `neuroimaging`
-
-The title reports functional connectivity network mapping of reward outcome abnormalities in major depressive disorder and addiction, using neuroimaging methods.
-
-### [Investigation of gene expression changes in the prefrontal cortex associated with bipolar disorder and the temporal expression profiles of candidate genes](https://www.sciencedirect.com/science/article/pii/S0165032726016861?dgcid=rss_sd_all)
-
-*Journal of Affective Disorders* · **0.60**
-
-`gene expression` `prefrontal cortex` `bipolar` `neurobiology`
-
-The title reports gene expression changes in the prefrontal cortex of individuals with bipolar disorder, a neurobiological investigation relevant to risk markers.
+The title reports a coordinate‑based fMRI meta‑analysis of episodic memory in depression, providing neuroimaging evidence relevant to mood disorder mechanisms.
 
 ---
 
@@ -381,60 +297,54 @@ The title reports gene expression changes in the prefrontal cortex of individual
 
 ### [Internet-Based Cognitive Behavioral Therapy for Adolescents With Chronic Medical Conditions and Symptoms of Depression and Anxiety: A Multicenter Randomized Clinical Trial](https://www.sciencedirect.com/science/article/pii/S0890856726022951?dgcid=rss_sd_all)
 
-*Journal of the American Academy of Child and Adolescent Psychiatry* · **0.85**
+*Journal of the American Academy of Child and Adolescent Psychiatry / PubMed* · **0.85** · 2026-12-21
 
-`Internet‑based CBT` `adolescents` `depression` `anxiety` `RCT` `multicenter`
+`iCBT` `adolescents` `depression` `anxiety` `digital`
 
-The title describes a multicenter randomized clinical trial of Internet‑based CBT for adolescents with depressive and anxiety symptoms, an intervention targeting youth mood disorders.
-
-### [Accelerated right prefrontal transcranial direct current stimulation for adolescent psychotic mania: A retrospective short communication](https://www.sciencedirect.com/science/article/pii/S0165032726017179?dgcid=rss_sd_all)
-
-*Journal of Affective Disorders / PubMed* · **0.70** · 2026-12-17
-
-`tDCS` `adolescent` `psychotic mania` `intervention`
-
-The title reports a retrospective review of accelerated tDCS treatment in adolescents with psychotic mania, an intervention for youth mood disturbance.
+The title reports a multicenter RCT of internet‑based CBT for adolescents with chronic medical conditions and depressive or anxious symptoms, directly targeting mental health interventions for youth.
 
 <details><summary>Abstract snippet</summary>
 
-BACKGROUND: Evidence for transcranial direct current stimulation (tDCS) in adolescent mania is scarce. We evaluated the safety and clinical outcomes of accelerated adjunctive right-prefrontal anodal tDCS in adolescents with psychotic mania. METHODS: In this retrospective record review, 22 inpatients aged 13-17 years received ten 20-minute sessions of 2-mA tDCS over five consecutive days while pharmacotherapy remained unchanged. The anode was placed at F4 and the cathode at Fp1. Young Mania…
+OBJECTIVE: Chronic medical conditions (CMC) in adolescents are often accompanied by symptoms of depression and anxiety, but only few patients have access to evidence-based mental healthcare globally. We aimed to evaluate the effectiveness of internet-based CBT (iCBT) for depression and anxiety in adolescents with CMC, as potentially accessible and scalable treatment format. METHOD: In this multicenter RCT, adolescents (12-21 years) with a diagnosis of type-1 diabetes, juvenile idiopathic…
 
 </details>
+
+### [Targeting Social Reward Sensitivity to Improve Social Disconnection in Anxiety and Depression: A Randomized Controlled Trial of Amplification of Positivity versus Stress Management Training](https://www.medrxiv.org/content/10.64898/2026.12.26.26371384v1?rss=1)
+
+*medRxiv Psychiatry and Clinical Psychology* · **0.75** · 2026-12-27
+
+`social reward` `positivity` `RCT` `anxiety` `depression`
+
+The title describes an RCT testing amplification of positivity versus stress management to improve social reward sensitivity in anxiety and depression, a transdiagnostic intervention relevant to modifiable risk.
+
+<details><summary>Abstract snippet</summary>
+
+Objective: The positive valence system supports social connection yet is hyporesponsive in internalizing psychopathology and insufficiently targeted by prevailing therapies. Amplification of Positivity (AMP) is a transdiagnostic cognitive-behavioral intervention shown to enhance social reward sensitivity, a candidate mechanism underpinning social connection. This randomized controlled trial tested replication of AMP-related social reward target engagement relative to Stress Management Training…
+
+</details>
+
+### [Brief self-compassion writing reduces adolescent anxiety with gender-specific effects: A randomized controlled trial](https://www.sciencedirect.com/science/article/pii/S016503272601757X?dgcid=rss_sd_all)
+
+*Journal of Affective Disorders* · **0.75**
+
+`self-compassion` `adolescent` `anxiety` `RCT`
+
+The title reports a randomized trial of brief self‑compassion writing reducing adolescent anxiety, a mental health intervention for youth but not focused on suicide risk.
 
 ### [A Digital Mental Health Literacy Program Reduces Adolescent Depression and Anxiety Symptoms in a District-Wide Trial](https://www.sciencedirect.com/science/article/pii/S1054139X26003678?dgcid=rss_sd_all)
 
-*Journal of Adolescent Health* · **0.68**
+*Journal of Adolescent Health* · **0.65**
 
-`digital intervention` `adolescent` `depression` `anxiety` `trial`
+`digital mental health` `depression` `anxiety` `adolescents` `trial`
 
-District-wide trial showing a digital mental health literacy program reduces adolescent depression and anxiety symptoms, a youth mood intervention without suicide focus.
+District-wide trial of a digital mental health literacy program reducing adolescent depression and anxiety symptoms.
 
-### [Leveraging clinician and digital health expert perspectives to inform digital suicide prevention interventions for sexual and gender minority youth.](https://pubmed.ncbi.nlm.nih.gov/43214217/)
+### [Accelerated right prefrontal transcranial direct current stimulation for adolescent psychotic mania: A retrospective short communication](https://www.sciencedirect.com/science/article/pii/S0165032726017179?dgcid=rss_sd_all)
 
-*Digit Health (PubMed)* · **0.65** · 2026-10-09
+*Journal of Affective Disorders* · **0.65**
 
-`digital health` `suicide prevention` `sexual minority` `youth` `implementation`
+`rTCDS` `adolescent` `psychotic mania` `intervention`
 
-Expert interviews explore barriers and facilitators for digital suicide prevention interventions in sexual and gender minority youth, focusing on implementation rather than risk factor characterization.
-
-<details><summary>Abstract snippet</summary>
-
-OBJECTIVE: Sexual and gender minority (SGM) youth face sharply elevated risk for suicidal thoughts and behaviors; digital and/or mobile health interventions may offer a promising but underutilized approach for this high-risk population. This study aims to understand barriers and facilitators for the development and implementation of digital health interventions for suicide prevention in SGM youth (SGMY). METHODS: We conducted semi-structured, one-on-one interviews with 16 experts (n=8 mental…
-
-</details>
-
-### [Promoting Help-Seeking in University Students at Risk of Suicide Using a Blended Mobile App Intervention: Pilot Randomized Controlled Trial and Qualitative Evaluation](https://mental.jmir.org/2026/1/e87852)
-
-*JMIR Mental Health* · **0.65** · 2026-12-17
-
-`blended app` `help‑seeking` `university students` `suicide risk` `pilot RCT`
-
-Pilot randomized controlled trial evaluates feasibility and acceptability of a blended mobile app designed to promote help‑seeking in university students at risk of suicide.
-
-<details><summary>Abstract snippet</summary>
-
-Background: Suicide is a leading cause of death among university students, yet many at-risk individuals do not seek professional help. Blended interventions combining digital tools with brief human support may help overcome barriers to care but remain understudied in this population. Objective: This study aims to assess the feasibility of recruitment, randomization, intervention delivery, and follow-up and the acceptability of 2 versions of a blended mobile app intervention, (CTA; Take Care of…
-
-</details>
+The title reports accelerated rTCDS treatment for adolescent psychotic mania, a therapeutic approach relevant to youth mood disorder interventions.
 
 ---
